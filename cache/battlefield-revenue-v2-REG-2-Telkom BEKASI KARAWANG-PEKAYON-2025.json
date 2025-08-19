@@ -1,0 +1,1684 @@
+{
+  "months": [
+    "Jan 2025",
+    "Feb 2025",
+    "Mar 2025",
+    "Apr 2025",
+    "May 2025",
+    "Jun 2025"
+  ],
+  "groups": [
+    {
+      "group1": "CONNECTIVITY",
+      "details": [
+        {
+          "month": "Jan 2025",
+          "group5": "NTE",
+          "revenue": 145000000,
+          "count": 4145
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "HSI B2B",
+          "revenue": 1603770307,
+          "count": 4083
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Sirkit Langganan Domestik",
+          "revenue": 35000,
+          "count": 1
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Wifi",
+          "revenue": 178923905,
+          "count": 1219
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Content",
+          "revenue": 4619517,
+          "count": 326
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "High Speed Internet",
+          "revenue": 1568252,
+          "count": 112
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "ISDN",
+          "revenue": 0,
+          "count": 2
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "ASTINet",
+          "revenue": 454110288,
+          "count": 181
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Metro Ethernet",
+          "revenue": 9980000,
+          "count": 3
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "NTE",
+          "revenue": 145978297,
+          "count": 4148
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "HSI B2B",
+          "revenue": 1625648488,
+          "count": 4088
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Sirkit Langganan Domestik",
+          "revenue": 35000,
+          "count": 1
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Wifi",
+          "revenue": 177813962,
+          "count": 1191
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Content",
+          "revenue": 4546075,
+          "count": 323
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "High Speed Internet",
+          "revenue": 1940628,
+          "count": 104
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "ISDN",
+          "revenue": 0,
+          "count": 2
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "ASTINet",
+          "revenue": 462028664,
+          "count": 185
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Metro Ethernet",
+          "revenue": 9980000,
+          "count": 3
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "NTE",
+          "revenue": 147430000,
+          "count": 4181
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "HSI B2B",
+          "revenue": 1655558177,
+          "count": 4120
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Sirkit Langganan Domestik",
+          "revenue": 35000,
+          "count": 1
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Wifi",
+          "revenue": 169811525,
+          "count": 1162
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Content",
+          "revenue": 4477904,
+          "count": 313
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "High Speed Internet",
+          "revenue": -459255,
+          "count": 111
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "ISDN",
+          "revenue": 0,
+          "count": 2
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "ASTINet",
+          "revenue": 472879032,
+          "count": 183
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Metro Ethernet",
+          "revenue": 9980000,
+          "count": 3
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "NTE",
+          "revenue": 149106667,
+          "count": 4217
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "HSI B2B",
+          "revenue": 1671151152,
+          "count": 4129
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Sirkit Langganan Domestik",
+          "revenue": 35000,
+          "count": 1
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Wifi",
+          "revenue": 167050967,
+          "count": 1144
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Content",
+          "revenue": 4419334,
+          "count": 306
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "High Speed Internet",
+          "revenue": -1760965,
+          "count": 109
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "ISDN",
+          "revenue": 0,
+          "count": 2
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "ASTINet",
+          "revenue": 461129876,
+          "count": 178
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Metro Ethernet",
+          "revenue": 9980000,
+          "count": 3
+        },
+        {
+          "month": "May 2025",
+          "group5": "NTE",
+          "revenue": 150050000,
+          "count": 4228
+        },
+        {
+          "month": "May 2025",
+          "group5": "HSI B2B",
+          "revenue": 1692043758,
+          "count": 4161
+        },
+        {
+          "month": "May 2025",
+          "group5": "Sirkit Langganan Domestik",
+          "revenue": 35000,
+          "count": 1
+        },
+        {
+          "month": "May 2025",
+          "group5": "Wifi",
+          "revenue": 165303827,
+          "count": 1133
+        },
+        {
+          "month": "May 2025",
+          "group5": "Content",
+          "revenue": 4278549,
+          "count": 301
+        },
+        {
+          "month": "May 2025",
+          "group5": "High Speed Internet",
+          "revenue": -4754256,
+          "count": 111
+        },
+        {
+          "month": "May 2025",
+          "group5": "ISDN",
+          "revenue": 0,
+          "count": 2
+        },
+        {
+          "month": "May 2025",
+          "group5": "ASTINet",
+          "revenue": 454801141,
+          "count": 177
+        },
+        {
+          "month": "May 2025",
+          "group5": "Metro Ethernet",
+          "revenue": 9980000,
+          "count": 3
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "NTE",
+          "revenue": 156450000,
+          "count": 4266
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "HSI B2B",
+          "revenue": 1713577627,
+          "count": 4196
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Sirkit Langganan Domestik",
+          "revenue": 35000,
+          "count": 1
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Wifi",
+          "revenue": 162040799,
+          "count": 1103
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Content",
+          "revenue": 4251001,
+          "count": 299
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "High Speed Internet",
+          "revenue": -4300944,
+          "count": 117
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "ISDN",
+          "revenue": 0,
+          "count": 2
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "ASTINet",
+          "revenue": 452028079,
+          "count": 174
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Metro Ethernet",
+          "revenue": 9980000,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "group1": "LEGACY",
+      "details": [
+        {
+          "month": "Jan 2025",
+          "group5": "Abonemen Flexi",
+          "revenue": 175000,
+          "count": 7
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "ISDN",
+          "revenue": 4800,
+          "count": 4
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Call Center 500",
+          "revenue": 7357500,
+          "count": 828
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Call Center 140XY",
+          "revenue": 1314228,
+          "count": 286
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Interconnection",
+          "revenue": 5227,
+          "count": 1
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Voice",
+          "revenue": 296218274,
+          "count": 10937
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Call to Domestic OLO",
+          "revenue": 30161049,
+          "count": 1492
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Abonemen Flexi",
+          "revenue": 175000,
+          "count": 7
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "ISDN",
+          "revenue": 4800,
+          "count": 2
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Call Center 500",
+          "revenue": 6958500,
+          "count": 828
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Call Center 140XY",
+          "revenue": 927234,
+          "count": 253
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Interconnection",
+          "revenue": 10454,
+          "count": 1
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Voice",
+          "revenue": 292968291,
+          "count": 10870
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "VoIP",
+          "revenue": 6045,
+          "count": 1
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Call to Domestic OLO",
+          "revenue": 28434936,
+          "count": 1528
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Abonemen Flexi",
+          "revenue": 150000,
+          "count": 6
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "ISDN",
+          "revenue": 34100,
+          "count": 3
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Call Center 500",
+          "revenue": 6467250,
+          "count": 826
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Call Center 140XY",
+          "revenue": 1029030,
+          "count": 276
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Voice",
+          "revenue": 290453576,
+          "count": 10731
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "VoIP",
+          "revenue": 10230,
+          "count": 1
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Call to Domestic OLO",
+          "revenue": 23314704,
+          "count": 1518
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Abonemen Flexi",
+          "revenue": 225000,
+          "count": 9
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "ISDN",
+          "revenue": 600,
+          "count": 1
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Call Center 500",
+          "revenue": 5088000,
+          "count": 721
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Call Center 140XY",
+          "revenue": 780741,
+          "count": 244
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Interconnection",
+          "revenue": 26728,
+          "count": 1
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Voice",
+          "revenue": 290260229,
+          "count": 10459
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Call to Domestic OLO",
+          "revenue": 23029529,
+          "count": 1365
+        },
+        {
+          "month": "May 2025",
+          "group5": "Abonemen Flexi",
+          "revenue": 275000,
+          "count": 11
+        },
+        {
+          "month": "May 2025",
+          "group5": "ISDN",
+          "revenue": 17200,
+          "count": 2
+        },
+        {
+          "month": "May 2025",
+          "group5": "Call Center 140XY",
+          "revenue": 843466,
+          "count": 234
+        },
+        {
+          "month": "May 2025",
+          "group5": "Call Center 500",
+          "revenue": 5675250,
+          "count": 730
+        },
+        {
+          "month": "May 2025",
+          "group5": "Interconnection",
+          "revenue": 62724,
+          "count": 1
+        },
+        {
+          "month": "May 2025",
+          "group5": "Voice",
+          "revenue": 286623562,
+          "count": 10546
+        },
+        {
+          "month": "May 2025",
+          "group5": "Call to Domestic OLO",
+          "revenue": 26089177,
+          "count": 1419
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Abonemen Flexi",
+          "revenue": 300000,
+          "count": 12
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "ISDN",
+          "revenue": 44900,
+          "count": 5
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Call Center 500",
+          "revenue": 6282750,
+          "count": 782
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Call Center 140XY",
+          "revenue": 970824,
+          "count": 273
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Interconnection",
+          "revenue": 10454,
+          "count": 1
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Voice",
+          "revenue": 286061251,
+          "count": 10549
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Call to Domestic OLO",
+          "revenue": 22380854,
+          "count": 1373
+        }
+      ]
+    },
+    {
+      "group1": "PLATFORM",
+      "details": [
+        {
+          "month": "Jan 2025",
+          "group5": "Manage Capacity Network",
+          "revenue": 1266000,
+          "count": 85
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "System Integration",
+          "revenue": 140000,
+          "count": 1
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Cloud",
+          "revenue": -140000,
+          "count": 5
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "NTE",
+          "revenue": -15000,
+          "count": 2
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Manage Capacity Network",
+          "revenue": 1258716,
+          "count": 85
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "System Integration",
+          "revenue": 140000,
+          "count": 1
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Cloud",
+          "revenue": -140000,
+          "count": 5
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "NTE",
+          "revenue": -15000,
+          "count": 2
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Manage Capacity Network",
+          "revenue": 1211936,
+          "count": 82
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "System Integration",
+          "revenue": 140000,
+          "count": 1
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Cloud",
+          "revenue": -140000,
+          "count": 5
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "NTE",
+          "revenue": -15000,
+          "count": 2
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Manage Capacity Network",
+          "revenue": 1167334,
+          "count": 79
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "System Integration",
+          "revenue": 140000,
+          "count": 1
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Cloud",
+          "revenue": -140000,
+          "count": 5
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "NTE",
+          "revenue": -15000,
+          "count": 2
+        },
+        {
+          "month": "May 2025",
+          "group5": "Manage Capacity Network",
+          "revenue": 1162000,
+          "count": 78
+        },
+        {
+          "month": "May 2025",
+          "group5": "System Integration",
+          "revenue": 140000,
+          "count": 1
+        },
+        {
+          "month": "May 2025",
+          "group5": "Cloud",
+          "revenue": -140000,
+          "count": 5
+        },
+        {
+          "month": "May 2025",
+          "group5": "NTE",
+          "revenue": -15000,
+          "count": 2
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Manage Capacity Network",
+          "revenue": 1134000,
+          "count": 76
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "System Integration",
+          "revenue": 140000,
+          "count": 1
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Cloud",
+          "revenue": -140000,
+          "count": 5
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "NTE",
+          "revenue": -15000,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "group1": "SERVICE",
+      "details": [
+        {
+          "month": "Jan 2025",
+          "group5": "Musik",
+          "revenue": 1678549,
+          "count": 202
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Game",
+          "revenue": 1900000,
+          "count": 92
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Content",
+          "revenue": 38066,
+          "count": 6
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "RBT",
+          "revenue": 21000,
+          "count": 1
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "Digital Ecosystem Education",
+          "revenue": 7769581,
+          "count": 14
+        },
+        {
+          "month": "Jan 2025",
+          "group5": "OCA",
+          "revenue": 5227398,
+          "count": 92
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Musik",
+          "revenue": 1652859,
+          "count": 200
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Game",
+          "revenue": 1880000,
+          "count": 91
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Content",
+          "revenue": 30000,
+          "count": 4
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "RBT",
+          "revenue": 21000,
+          "count": 1
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "Digital Ecosystem Education",
+          "revenue": 7826000,
+          "count": 14
+        },
+        {
+          "month": "Feb 2025",
+          "group5": "OCA",
+          "revenue": 6216776,
+          "count": 113
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Musik",
+          "revenue": 1596130,
+          "count": 192
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Game",
+          "revenue": 1800000,
+          "count": 87
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Content",
+          "revenue": 30000,
+          "count": 4
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "RBT",
+          "revenue": 21000,
+          "count": 1
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "Digital Ecosystem Education",
+          "revenue": 7826000,
+          "count": 14
+        },
+        {
+          "month": "Mar 2025",
+          "group5": "OCA",
+          "revenue": 7950387,
+          "count": 157
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Musik",
+          "revenue": 1577667,
+          "count": 189
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Game",
+          "revenue": 1800000,
+          "count": 87
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Content",
+          "revenue": 30000,
+          "count": 4
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "RBT",
+          "revenue": 21000,
+          "count": 1
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "Digital Ecosystem Education",
+          "revenue": 7826000,
+          "count": 14
+        },
+        {
+          "month": "Apr 2025",
+          "group5": "OCA",
+          "revenue": 83075027,
+          "count": 174
+        },
+        {
+          "month": "May 2025",
+          "group5": "Musik",
+          "revenue": 1553387,
+          "count": 186
+        },
+        {
+          "month": "May 2025",
+          "group5": "Antares",
+          "revenue": 21162,
+          "count": 1
+        },
+        {
+          "month": "May 2025",
+          "group5": "Game",
+          "revenue": 1760000,
+          "count": 85
+        },
+        {
+          "month": "May 2025",
+          "group5": "Content",
+          "revenue": 25000,
+          "count": 3
+        },
+        {
+          "month": "May 2025",
+          "group5": "RBT",
+          "revenue": 21000,
+          "count": 1
+        },
+        {
+          "month": "May 2025",
+          "group5": "Digital Ecosystem Education",
+          "revenue": 7521646,
+          "count": 14
+        },
+        {
+          "month": "May 2025",
+          "group5": "OCA",
+          "revenue": 10202402,
+          "count": 183
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Musik",
+          "revenue": 1500667,
+          "count": 180
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Antares",
+          "revenue": 56034,
+          "count": 3
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Game",
+          "revenue": 1720000,
+          "count": 83
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Content",
+          "revenue": 25000,
+          "count": 3
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "RBT",
+          "revenue": 21000,
+          "count": 1
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "Digital Ecosystem Education",
+          "revenue": 7271000,
+          "count": 13
+        },
+        {
+          "month": "Jun 2025",
+          "group5": "OCA",
+          "revenue": 11521540,
+          "count": 212
+        }
+      ]
+    }
+  ],
+  "data": {
+    "Jan 2025": {
+      "CONNECTIVITY": {
+        "NTE": {
+          "revenue": 145000000,
+          "count": 4145
+        },
+        "HSI B2B": {
+          "revenue": 1603770307,
+          "count": 4083
+        },
+        "Sirkit Langganan Domestik": {
+          "revenue": 35000,
+          "count": 1
+        },
+        "Wifi": {
+          "revenue": 178923905,
+          "count": 1219
+        },
+        "Content": {
+          "revenue": 4619517,
+          "count": 326
+        },
+        "High Speed Internet": {
+          "revenue": 1568252,
+          "count": 112
+        },
+        "ISDN": {
+          "revenue": 0,
+          "count": 2
+        },
+        "ASTINet": {
+          "revenue": 454110288,
+          "count": 181
+        },
+        "Metro Ethernet": {
+          "revenue": 9980000,
+          "count": 3
+        }
+      },
+      "SERVICE": {
+        "Musik": {
+          "revenue": 1678549,
+          "count": 202
+        },
+        "Game": {
+          "revenue": 1900000,
+          "count": 92
+        },
+        "Content": {
+          "revenue": 38066,
+          "count": 6
+        },
+        "RBT": {
+          "revenue": 21000,
+          "count": 1
+        },
+        "Digital Ecosystem Education": {
+          "revenue": 7769581,
+          "count": 14
+        },
+        "OCA": {
+          "revenue": 5227398,
+          "count": 92
+        }
+      },
+      "LEGACY": {
+        "Abonemen Flexi": {
+          "revenue": 175000,
+          "count": 7
+        },
+        "ISDN": {
+          "revenue": 4800,
+          "count": 4
+        },
+        "Call Center 500": {
+          "revenue": 7357500,
+          "count": 828
+        },
+        "Call Center 140XY": {
+          "revenue": 1314228,
+          "count": 286
+        },
+        "Interconnection": {
+          "revenue": 5227,
+          "count": 1
+        },
+        "Voice": {
+          "revenue": 296218274,
+          "count": 10937
+        },
+        "Call to Domestic OLO": {
+          "revenue": 30161049,
+          "count": 1492
+        }
+      },
+      "PLATFORM": {
+        "Manage Capacity Network": {
+          "revenue": 1266000,
+          "count": 85
+        },
+        "System Integration": {
+          "revenue": 140000,
+          "count": 1
+        },
+        "Cloud": {
+          "revenue": -140000,
+          "count": 5
+        },
+        "NTE": {
+          "revenue": -15000,
+          "count": 2
+        }
+      }
+    },
+    "Feb 2025": {
+      "CONNECTIVITY": {
+        "NTE": {
+          "revenue": 145978297,
+          "count": 4148
+        },
+        "HSI B2B": {
+          "revenue": 1625648488,
+          "count": 4088
+        },
+        "Sirkit Langganan Domestik": {
+          "revenue": 35000,
+          "count": 1
+        },
+        "Wifi": {
+          "revenue": 177813962,
+          "count": 1191
+        },
+        "Content": {
+          "revenue": 4546075,
+          "count": 323
+        },
+        "High Speed Internet": {
+          "revenue": 1940628,
+          "count": 104
+        },
+        "ISDN": {
+          "revenue": 0,
+          "count": 2
+        },
+        "ASTINet": {
+          "revenue": 462028664,
+          "count": 185
+        },
+        "Metro Ethernet": {
+          "revenue": 9980000,
+          "count": 3
+        }
+      },
+      "SERVICE": {
+        "Musik": {
+          "revenue": 1652859,
+          "count": 200
+        },
+        "Game": {
+          "revenue": 1880000,
+          "count": 91
+        },
+        "Content": {
+          "revenue": 30000,
+          "count": 4
+        },
+        "RBT": {
+          "revenue": 21000,
+          "count": 1
+        },
+        "Digital Ecosystem Education": {
+          "revenue": 7826000,
+          "count": 14
+        },
+        "OCA": {
+          "revenue": 6216776,
+          "count": 113
+        }
+      },
+      "LEGACY": {
+        "Abonemen Flexi": {
+          "revenue": 175000,
+          "count": 7
+        },
+        "ISDN": {
+          "revenue": 4800,
+          "count": 2
+        },
+        "Call Center 500": {
+          "revenue": 6958500,
+          "count": 828
+        },
+        "Call Center 140XY": {
+          "revenue": 927234,
+          "count": 253
+        },
+        "Interconnection": {
+          "revenue": 10454,
+          "count": 1
+        },
+        "Voice": {
+          "revenue": 292968291,
+          "count": 10870
+        },
+        "VoIP": {
+          "revenue": 6045,
+          "count": 1
+        },
+        "Call to Domestic OLO": {
+          "revenue": 28434936,
+          "count": 1528
+        }
+      },
+      "PLATFORM": {
+        "Manage Capacity Network": {
+          "revenue": 1258716,
+          "count": 85
+        },
+        "System Integration": {
+          "revenue": 140000,
+          "count": 1
+        },
+        "Cloud": {
+          "revenue": -140000,
+          "count": 5
+        },
+        "NTE": {
+          "revenue": -15000,
+          "count": 2
+        }
+      }
+    },
+    "Mar 2025": {
+      "CONNECTIVITY": {
+        "NTE": {
+          "revenue": 147430000,
+          "count": 4181
+        },
+        "HSI B2B": {
+          "revenue": 1655558177,
+          "count": 4120
+        },
+        "Sirkit Langganan Domestik": {
+          "revenue": 35000,
+          "count": 1
+        },
+        "Wifi": {
+          "revenue": 169811525,
+          "count": 1162
+        },
+        "Content": {
+          "revenue": 4477904,
+          "count": 313
+        },
+        "High Speed Internet": {
+          "revenue": -459255,
+          "count": 111
+        },
+        "ISDN": {
+          "revenue": 0,
+          "count": 2
+        },
+        "ASTINet": {
+          "revenue": 472879032,
+          "count": 183
+        },
+        "Metro Ethernet": {
+          "revenue": 9980000,
+          "count": 3
+        }
+      },
+      "SERVICE": {
+        "Musik": {
+          "revenue": 1596130,
+          "count": 192
+        },
+        "Game": {
+          "revenue": 1800000,
+          "count": 87
+        },
+        "Content": {
+          "revenue": 30000,
+          "count": 4
+        },
+        "RBT": {
+          "revenue": 21000,
+          "count": 1
+        },
+        "Digital Ecosystem Education": {
+          "revenue": 7826000,
+          "count": 14
+        },
+        "OCA": {
+          "revenue": 7950387,
+          "count": 157
+        }
+      },
+      "LEGACY": {
+        "Abonemen Flexi": {
+          "revenue": 150000,
+          "count": 6
+        },
+        "ISDN": {
+          "revenue": 34100,
+          "count": 3
+        },
+        "Call Center 500": {
+          "revenue": 6467250,
+          "count": 826
+        },
+        "Call Center 140XY": {
+          "revenue": 1029030,
+          "count": 276
+        },
+        "Voice": {
+          "revenue": 290453576,
+          "count": 10731
+        },
+        "VoIP": {
+          "revenue": 10230,
+          "count": 1
+        },
+        "Call to Domestic OLO": {
+          "revenue": 23314704,
+          "count": 1518
+        }
+      },
+      "PLATFORM": {
+        "Manage Capacity Network": {
+          "revenue": 1211936,
+          "count": 82
+        },
+        "System Integration": {
+          "revenue": 140000,
+          "count": 1
+        },
+        "Cloud": {
+          "revenue": -140000,
+          "count": 5
+        },
+        "NTE": {
+          "revenue": -15000,
+          "count": 2
+        }
+      }
+    },
+    "Apr 2025": {
+      "CONNECTIVITY": {
+        "NTE": {
+          "revenue": 149106667,
+          "count": 4217
+        },
+        "HSI B2B": {
+          "revenue": 1671151152,
+          "count": 4129
+        },
+        "Sirkit Langganan Domestik": {
+          "revenue": 35000,
+          "count": 1
+        },
+        "Wifi": {
+          "revenue": 167050967,
+          "count": 1144
+        },
+        "Content": {
+          "revenue": 4419334,
+          "count": 306
+        },
+        "High Speed Internet": {
+          "revenue": -1760965,
+          "count": 109
+        },
+        "ISDN": {
+          "revenue": 0,
+          "count": 2
+        },
+        "ASTINet": {
+          "revenue": 461129876,
+          "count": 178
+        },
+        "Metro Ethernet": {
+          "revenue": 9980000,
+          "count": 3
+        }
+      },
+      "SERVICE": {
+        "Musik": {
+          "revenue": 1577667,
+          "count": 189
+        },
+        "Game": {
+          "revenue": 1800000,
+          "count": 87
+        },
+        "Content": {
+          "revenue": 30000,
+          "count": 4
+        },
+        "RBT": {
+          "revenue": 21000,
+          "count": 1
+        },
+        "Digital Ecosystem Education": {
+          "revenue": 7826000,
+          "count": 14
+        },
+        "OCA": {
+          "revenue": 83075027,
+          "count": 174
+        }
+      },
+      "LEGACY": {
+        "Abonemen Flexi": {
+          "revenue": 225000,
+          "count": 9
+        },
+        "ISDN": {
+          "revenue": 600,
+          "count": 1
+        },
+        "Call Center 500": {
+          "revenue": 5088000,
+          "count": 721
+        },
+        "Call Center 140XY": {
+          "revenue": 780741,
+          "count": 244
+        },
+        "Interconnection": {
+          "revenue": 26728,
+          "count": 1
+        },
+        "Voice": {
+          "revenue": 290260229,
+          "count": 10459
+        },
+        "Call to Domestic OLO": {
+          "revenue": 23029529,
+          "count": 1365
+        }
+      },
+      "PLATFORM": {
+        "Manage Capacity Network": {
+          "revenue": 1167334,
+          "count": 79
+        },
+        "System Integration": {
+          "revenue": 140000,
+          "count": 1
+        },
+        "Cloud": {
+          "revenue": -140000,
+          "count": 5
+        },
+        "NTE": {
+          "revenue": -15000,
+          "count": 2
+        }
+      }
+    },
+    "May 2025": {
+      "CONNECTIVITY": {
+        "NTE": {
+          "revenue": 150050000,
+          "count": 4228
+        },
+        "HSI B2B": {
+          "revenue": 1692043758,
+          "count": 4161
+        },
+        "Sirkit Langganan Domestik": {
+          "revenue": 35000,
+          "count": 1
+        },
+        "Wifi": {
+          "revenue": 165303827,
+          "count": 1133
+        },
+        "Content": {
+          "revenue": 4278549,
+          "count": 301
+        },
+        "High Speed Internet": {
+          "revenue": -4754256,
+          "count": 111
+        },
+        "ISDN": {
+          "revenue": 0,
+          "count": 2
+        },
+        "ASTINet": {
+          "revenue": 454801141,
+          "count": 177
+        },
+        "Metro Ethernet": {
+          "revenue": 9980000,
+          "count": 3
+        }
+      },
+      "SERVICE": {
+        "Musik": {
+          "revenue": 1553387,
+          "count": 186
+        },
+        "Antares": {
+          "revenue": 21162,
+          "count": 1
+        },
+        "Game": {
+          "revenue": 1760000,
+          "count": 85
+        },
+        "Content": {
+          "revenue": 25000,
+          "count": 3
+        },
+        "RBT": {
+          "revenue": 21000,
+          "count": 1
+        },
+        "Digital Ecosystem Education": {
+          "revenue": 7521646,
+          "count": 14
+        },
+        "OCA": {
+          "revenue": 10202402,
+          "count": 183
+        }
+      },
+      "LEGACY": {
+        "Abonemen Flexi": {
+          "revenue": 275000,
+          "count": 11
+        },
+        "ISDN": {
+          "revenue": 17200,
+          "count": 2
+        },
+        "Call Center 140XY": {
+          "revenue": 843466,
+          "count": 234
+        },
+        "Call Center 500": {
+          "revenue": 5675250,
+          "count": 730
+        },
+        "Interconnection": {
+          "revenue": 62724,
+          "count": 1
+        },
+        "Voice": {
+          "revenue": 286623562,
+          "count": 10546
+        },
+        "Call to Domestic OLO": {
+          "revenue": 26089177,
+          "count": 1419
+        }
+      },
+      "PLATFORM": {
+        "Manage Capacity Network": {
+          "revenue": 1162000,
+          "count": 78
+        },
+        "System Integration": {
+          "revenue": 140000,
+          "count": 1
+        },
+        "Cloud": {
+          "revenue": -140000,
+          "count": 5
+        },
+        "NTE": {
+          "revenue": -15000,
+          "count": 2
+        }
+      }
+    },
+    "Jun 2025": {
+      "CONNECTIVITY": {
+        "NTE": {
+          "revenue": 156450000,
+          "count": 4266
+        },
+        "HSI B2B": {
+          "revenue": 1713577627,
+          "count": 4196
+        },
+        "Sirkit Langganan Domestik": {
+          "revenue": 35000,
+          "count": 1
+        },
+        "Wifi": {
+          "revenue": 162040799,
+          "count": 1103
+        },
+        "Content": {
+          "revenue": 4251001,
+          "count": 299
+        },
+        "High Speed Internet": {
+          "revenue": -4300944,
+          "count": 117
+        },
+        "ISDN": {
+          "revenue": 0,
+          "count": 2
+        },
+        "ASTINet": {
+          "revenue": 452028079,
+          "count": 174
+        },
+        "Metro Ethernet": {
+          "revenue": 9980000,
+          "count": 3
+        }
+      },
+      "SERVICE": {
+        "Musik": {
+          "revenue": 1500667,
+          "count": 180
+        },
+        "Antares": {
+          "revenue": 56034,
+          "count": 3
+        },
+        "Game": {
+          "revenue": 1720000,
+          "count": 83
+        },
+        "Content": {
+          "revenue": 25000,
+          "count": 3
+        },
+        "RBT": {
+          "revenue": 21000,
+          "count": 1
+        },
+        "Digital Ecosystem Education": {
+          "revenue": 7271000,
+          "count": 13
+        },
+        "OCA": {
+          "revenue": 11521540,
+          "count": 212
+        }
+      },
+      "LEGACY": {
+        "Abonemen Flexi": {
+          "revenue": 300000,
+          "count": 12
+        },
+        "ISDN": {
+          "revenue": 44900,
+          "count": 5
+        },
+        "Call Center 500": {
+          "revenue": 6282750,
+          "count": 782
+        },
+        "Call Center 140XY": {
+          "revenue": 970824,
+          "count": 273
+        },
+        "Interconnection": {
+          "revenue": 10454,
+          "count": 1
+        },
+        "Voice": {
+          "revenue": 286061251,
+          "count": 10549
+        },
+        "Call to Domestic OLO": {
+          "revenue": 22380854,
+          "count": 1373
+        }
+      },
+      "PLATFORM": {
+        "Manage Capacity Network": {
+          "revenue": 1134000,
+          "count": 76
+        },
+        "System Integration": {
+          "revenue": 140000,
+          "count": 1
+        },
+        "Cloud": {
+          "revenue": -140000,
+          "count": 5
+        },
+        "NTE": {
+          "revenue": -15000,
+          "count": 2
+        }
+      }
+    }
+  }
+}

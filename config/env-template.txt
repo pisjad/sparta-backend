@@ -1,0 +1,44 @@
+# Copy this content to your .env file
+
+# MySQL Database Configuration
+DB_HOST=localhost
+DB_USER=your_mysql_user
+DB_PASSWORD=your_mysql_password
+DB_NAME=your_mysql_database
+
+# Oracle Database Configuration for PMS
+ORACLE_USER=PMSDBS
+ORACLE_PASSWORD="telkom#2015"
+ORACLE_CONNECT_STRING=10.62.165.144:1521/DADBS
+
+# Oracle Database Configuration for Revenue Data
+ORACLE_REVENUE_USER=usr_dbs2
+ORACLE_REVENUE_PASSWORD="telkom135"
+ORACLE_REVENUE_CONNECT_STRING=10.62.165.144:1521/DADBS
+
+# JWT Configuration
+JWT_SECRET=your_jwt_secret_key_here
+JWT_REFRESH_SECRET=your_jwt_refresh_secret_key_here
+
+# External API Configuration (MyTens)
+MYTENS_CLIENT_ID=dGVsa29tdGRzY3VzdG9tZXI=
+MYTENS_CLIENT_SECRET=ZDNhMjk2MmYtOTM1Ni00MzJjLTk0NDYtOTkyOTNhODM1ZTQz
+MYTENS_USERNAME=940076
+MYTENS_PASSWORD=Raffa5th
+
+# Other Environment Variables
+NODE_ENV=development
+PORT=3001
+OPENAI_API_KEY=your_openai_api_key_here
+
+# CORS Configuration for HTTPS Web Access
+# Set this to your frontend HTTPS URL
+CORS_ORIGIN=https://your-frontend-domain.com
+# Examples:
+# CORS_ORIGIN=https://sparta.telkom.co.id
+# CORS_ORIGIN=https://bridge.telkom.co.id
+# CORS_ORIGIN=https://localhost:3000
+
+# Rate Limiting
+RATE_LIMIT_MAX=100
+RATE_LIMIT_WINDOW_MS=900000 
